@@ -89,8 +89,8 @@ python app.py
 ## Project Team
 
 - Addi Bumblauskas
-- Tyler
-- Lily
+- Tyler Raikar
+- Lily Krienke
 
 ## Academic Information
 
