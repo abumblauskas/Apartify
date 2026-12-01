@@ -20,7 +20,19 @@ Finding an affordable apartment can be overwhelming, especially for college stud
 - **Data Visualizations:** Compare rental prices and explore historical rental trends.
 - **Back-End API:** Access application functions through Gradio API endpoints.
 - **Privacy Policy:** Understand how user information is handled.
+## Application Screenshots
 
+### Home Page
+![Apartify Home Page](homepage.png)
+
+### Budget Calculator
+![Apartify Budget Calculator](calculator.png)
+
+### Personalized Results
+![Apartify Personalized Results](results.png)
+
+### Chicago Rental Market
+![Apartify Chicago Rental Market](rentalmarket.png)
 ## Technologies Used
 
 - Python
